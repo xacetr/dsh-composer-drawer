@@ -44,12 +44,12 @@
       },
       "versions": [
         {
-          "version": "1.6.0",
+          "version": "1.7.0",
           "publishTimestamp": 1796382974,
           "source": {
             "type": "git",
             "url": "https://github.com/xacetr/dsh-composer-drawer.git",
-            "commit": "30e1edcbb5db1beb014356359c0cfffc995f607e"
+            "commit": "b443e38b398f7ac906bff0e1665e8ed9bb6f5ef9"
           },
           "engines": {
             "node": ">=22"
