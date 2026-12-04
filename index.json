@@ -49,7 +49,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/xacetr/dsh-composer-drawer.git",
-            "commit": "d8d911c90e1cb702ec9b07d8785d1ba2ce140f95"
+            "commit": "262ac8bc74433cc9c2f423ffe03bb7ef90c3f7fe"
           },
           "engines": {
             "node": ">=22"
