@@ -1,15 +1,28 @@
+<p align="center">
+  <img src="assets/icon-180.png" alt="dsh-composer-drawer" width="96">
+</p>
+
 # dsh-composer-drawer
 
-DeepSeek Harness 输入框工具栏收纳条：第三方插件不再挤在工具行里，而是收进卡片底部一条可横向滚动的栏；
-卡片雾透壁纸，原生控件（模型选择、权限、发送）一个字节都不动。
+**插件装到十个，输入框也还是一行。**
+
+DeepSeek Harness 的输入框里，每装一个插件就往工具行塞一个芯片。装到六七个就换行、被卡片边缘切掉、输入区被撑成一大块。
+这个插件把它们全收进一个 28×28 的九宫格按钮：要用的时候点开，芯片在输入行下方铺成一条横向滚动条；
+不用的时候收起，输入框回到一行的高度。模型选择、权限、发送按钮——一个像素都不动。
 
 <p align="center">
   <img src="docs/before-after-crop.png" alt="before / after" width="880">
 </p>
 
 <p align="center">
-  <em>上：所有插件平分工具行，芯片被挤掉、卡片压住壁纸 · 下：收成一个九宫格按钮，展开在卡片底部横向滚动</em>
+  <em>上：不开收纳，插件芯片全挤在工具行里，输入框被撑高 · 下：开收纳，芯片收进一个 9 点按钮，输入框回落</em>
 </p>
+
+**一行装得上**：
+
+```bash
+dsh plugin add "git+https://github.com/xacetr/dsh-composer-drawer.git"
+```
 
 ## 解决什么
 
@@ -31,10 +44,12 @@ DeepSeek Harness 输入框工具栏收纳条：第三方插件不再挤在工具
 
 ## 安装
 
-推荐直接从仓库装（pnpm 会把它当普通依赖拉下来，`cordis.patch.yml` 由 `dsh.bundle.patch` 自动接上）：
+（pnpm 会把它当普通依赖拉下来，`cordis.patch.yml` 由 `dsh.bundle.patch` 自动接上）
+
+要钉版本就把 `#` 后面换成 commit / tag：
 
 ```bash
-dsh plugin add "git+https://github.com/xacetr/dsh-composer-drawer.git#30e1edcbb5db1beb014356359c0cfffc995f607e" --profile <profile>
+dsh plugin add "git+https://github.com/xacetr/dsh-composer-drawer.git#v1.6.0" --profile <profile>
 ```
 
 手动装（离线 / 想改源码时）：
