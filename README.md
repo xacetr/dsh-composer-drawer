@@ -11,6 +11,14 @@ DeepSeek Harness 的输入框里，每装一个插件就往工具行塞一个芯
 不用的时候收起，输入框回到一行的高度。模型选择、权限、发送按钮——一个像素都不动。
 
 <p align="center">
+  <img src="docs/toggle.gif" alt="toggle demo" width="806">
+</p>
+
+<p align="center">
+  <em>点一下九宫格：芯片铺开 / 收起，输入框跟着长高 / 回落</em>
+</p>
+
+<p align="center">
   <img src="docs/before-after-crop.png" alt="before / after" width="880">
 </p>
 
