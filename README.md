@@ -31,6 +31,14 @@ DeepSeek Harness 输入框工具栏收纳条：第三方插件不再挤在工具
 
 ## 安装
 
+推荐直接从仓库装（pnpm 会把它当普通依赖拉下来，`cordis.patch.yml` 由 `dsh.bundle.patch` 自动接上）：
+
+```bash
+dsh plugin add "git+https://github.com/xacetr/dsh-composer-drawer.git#30e1edcbb5db1beb014356359c0cfffc995f607e" --profile <profile>
+```
+
+手动装（离线 / 想改源码时）：
+
 ```bash
 # 1) 放进 profile 的 node_modules
 cp -r dsh-composer-drawer "<profile>/node_modules/"
@@ -46,7 +54,7 @@ cp -r dsh-composer-drawer "<profile>/node_modules/"
 ```
 
 改完重启 DSH 桌面端（客户端产物在启动时编进 `__DSH_BOOT__`）。
-卸载：从 `cordis.patch.yml` 删掉那条 insert、从 `dsh.profile.bundles` 去掉名字，再删目录。
+卸载：`dsh plugin remove dsh-composer-drawer --profile <profile>`；手动装的按上面三步倒着来。
 
 ## 配置
 
