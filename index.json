@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "title": {
+    "en": "dsh-composer-drawer",
+    "zh": "dsh-composer-drawer 插件索引"
+  },
+  "description": {
+    "en": "Composer drawer for DeepSeek Harness: plugin chips go into a side drawer, the input card turns glassy over the wallpaper, native controls stay put.",
+    "zh": "DeepSeek Harness 输入框抽屉：插件芯片收进侧边抽屉，输入卡雾透毛玻璃，原生控件保持原位。"
+  },
+  "metadata": {
+    "categories": {
+      "ui": {
+        "title": {
+          "en": "UI Enhancements",
+          "zh": "UI 增强"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-composer-drawer",
+      "title": "xacetr/dsh-composer-drawer",
+      "description": {
+        "en": "Moves composer plugin chips into a side drawer so the input card stays uncluttered, and makes the card glassy over the wallpaper.",
+        "zh": "把输入框插件芯片收进侧边抽屉，输入卡变成雾透毛玻璃，壁纸透出来。"
+      },
+      "homepage": "https://github.com/xacetr/dsh-composer-drawer",
+      "repository": {
+        "url": "https://github.com/xacetr/dsh-composer-drawer"
+      },
+      "metadata": {
+        "category": "ui",
+        "keywords": [
+          "composer",
+          "toolbar",
+          "drawer",
+          "glass",
+          "ui"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.6.0",
+          "publishTimestamp": 1796382974,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/xacetr/dsh-composer-drawer.git",
+            "commit": "d8d911c90e1cb702ec9b07d8785d1ba2ce140f95"
+          },
+          "engines": {
+            "node": ">=22"
+          }
+        }
+      ]
+    }
+  ]
+}
